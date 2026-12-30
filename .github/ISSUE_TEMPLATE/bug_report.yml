@@ -1,0 +1,47 @@
+name: Bug 反馈
+description: 功能异常、闪退、下载失败等问题
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提之前先搜一下已有 Issue。涉及接口报错请贴 HTTP 状态码，并**给 Token 打码**。
+  - type: input
+    id: version
+    attributes:
+      label: App 版本
+      placeholder: 例如 1.1.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号与系统
+      placeholder: 例如 小米 14 / HyperOS 2.0 / Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 问题现象
+      placeholder: 在哪个页面、点了什么、出现了什么
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开搜索页
+        2. 输入 xxx
+        3. 点详情 → 下载
+        4. 卡在 0%
+    validations:
+      required: false
+  - type: input
+    id: mirror
+    attributes:
+      label: 当时使用的镜像线路
+      placeholder: 例如 API: api.github.com，下载: gh-proxy.com
+    validations:
+      required: false

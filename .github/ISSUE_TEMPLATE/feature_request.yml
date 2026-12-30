@@ -1,0 +1,24 @@
+name: 功能建议
+description: 想要的新能力或体验改进
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到的场景
+      placeholder: 什么情况下觉得现在不好用
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 想要的解法
+      placeholder: 期望 App 怎么做
+    validations:
+      required: true
+  - type: textarea
+    id: alt
+    attributes:
+      label: 备选方案
+    validations:
+      required: false
