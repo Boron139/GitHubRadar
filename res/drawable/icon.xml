@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="432dp"
+    android:height="432dp"
+    android:viewportWidth="432"
+    android:viewportHeight="432">
+    <!-- 深色底 -->
+    <path
+        android:fillColor="#0D1117"
+        android:pathData="M0,0h432v432h-432z" />
+    <!-- 扫描扇形 -->
+    <path
+        android:fillColor="#3FB950"
+        android:fillAlpha="0.16"
+        android:pathData="M216,216 L216,41 A175,175 0 0,1 335,90 Z" />
+    <!-- 外圈 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3FB950"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="14"
+        android:pathData="M216,41 a175,175 0 1,1 -0.1,0" />
+    <!-- 中圈 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3FB950"
+        android:strokeAlpha="0.5"
+        android:strokeWidth="10"
+        android:pathData="M216,101 a115,115 0 1,1 -0.1,0" />
+    <!-- 十字线 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3FB950"
+        android:strokeAlpha="0.25"
+        android:strokeWidth="8"
+        android:pathData="M41,216 h350 M216,41 v350" />
+    <!-- 目标点 -->
+    <path
+        android:fillColor="#3FB950"
+        android:pathData="M292,152 a26,26 0 1,1 -0.1,0" />
+    <path
+        android:fillColor="#E6EDF3"
+        android:pathData="M218,262 a13,13 0 1,1 -0.1,0" />
+    <!-- 中心 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M216,204 a12,12 0 1,1 -0.1,0" />
+</vector>
